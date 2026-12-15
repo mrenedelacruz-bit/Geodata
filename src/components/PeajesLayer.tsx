@@ -3,7 +3,7 @@ import { CircleMarker, Popup } from 'react-leaflet';
 
 /**
  * Las 18 estaciones de peaje RD Vial con su tráfico REAL medido, por año
- * (2021 – jun 2026). El año activo lo elige el usuario en el control de
+ * (2021 – nov 2026). El año activo lo elige el usuario en el control de
  * capas; cada estación se dibuja escalada y coloreada por su promedio de
  * vehículos/día en ese año. Coordenadas validadas por el usuario contra el
  * Inventario Vial del MOPC; serie del dataset "Tráfico de las Estaciones de
@@ -15,7 +15,7 @@ export interface PeajeMapStation {
   c: string;
   lat: number;
   lon: number;
-  /** Serie anual: total y promedio diario (2026 = enero-junio). */
+  /** Serie anual: total y promedio diario (2026 = enero-noviembre). */
   y: Record<string, { t: number; d: number }>;
 }
 
@@ -89,7 +89,7 @@ export default function PeajesLayer({ year }: Props) {
                 {yd ? (
                   <div>
                     {year}
-                    {year === '2026' ? ' (ene-jun)' : ''}:{' '}
+                    {year === '2026' ? ' (ene-nov)' : ''}:{' '}
                     <strong>{yd.d.toLocaleString('es-DO')} veh/día</strong>
                     {growth !== null && (
                       <span style={{ color: growth >= 0 ? '#16a34a' : '#dc2626' }}>

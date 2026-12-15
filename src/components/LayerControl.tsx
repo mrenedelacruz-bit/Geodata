@@ -211,7 +211,7 @@ export default function LayerControl({
           >
             {PEAJE_YEARS.map((y) => (
               <option key={y} value={y}>
-                📅 {y}{y === '2026' ? ' (ene-jun)' : ''}
+                📅 {y}{y === '2026' ? ' (ene-nov)' : ''}
               </option>
             ))}
           </select>

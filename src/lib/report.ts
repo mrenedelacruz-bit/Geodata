@@ -280,7 +280,7 @@ export function openPrintReport(data: ReportData): void {
     peajes.length
       ? `<h2>Flujo vehicular real — estaciones de peaje (RD Vial, corte ${esc(PEAJES_CUTOFF)})</h2>
   <table class="lista">
-    <tr><th>Estación</th><th>Corredor</th><th>Vehículos/día (prom. 2025)</th><th>Crecimiento del tráfico anual</th><th>Vehículos/día (ene-jun 2026)</th></tr>
+    <tr><th>Estación</th><th>Corredor</th><th>Vehículos/día (prom. 2025)</th><th>Crecimiento del tráfico anual</th><th>Vehículos/día (ene-nov 2026)</th></tr>
     ${peajes
       .map(
         (p) =>

@@ -146,12 +146,13 @@ export function regionalPovertyFor(location: string): RegionalPoverty | null {
 }
 
 /**
- * Pobreza monetaria general nacional, cifras preliminares enero-marzo 2026 —
- * "Infografía de seguimiento a cifras preliminares de pobreza monetaria"
- * (Ministerio de Hacienda y Economía, Viceministerio de Economía).
- * Urbana 14.8%, rural 18.8%. Referencia de tendencia: 2025 cerró en 17.3%.
+ * Pobreza monetaria general nacional, cifras preliminares enero-septiembre
+ * 2026 — "Infografía de seguimiento a cifras preliminares de pobreza
+ * monetaria" (Ministerio de Hacienda y Economía, validada por ONE y BCRD):
+ * 14.8% general, reducción de 2.9 pts vs. igual período 2025.
+ * Referencia de tendencia: ene-mar 2026 fue 15.4%; 2025 cerró en 17.3%.
  */
-export const NATIONAL_POVERTY = { pct: 15.4, period: 'ene-mar 2026, preliminar' };
+export const NATIONAL_POVERTY = { pct: 14.8, period: 'ene-sep 2026, preliminar' };
 
 /**
  * Contexto oficial 2025 — Boletín Anual de Estadísticas Oficiales de Pobreza
